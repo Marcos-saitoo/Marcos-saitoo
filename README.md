@@ -1,8 +1,10 @@
-<img src="./assets/banner.svg" width="100%" alt="Marcos Saito, systems development student at ETEC">
+<img src="./assets/banner.svg" width="100%" alt="Marcos Saito, systems developer and student">
 
 <sub>My name and title, split into tokens the way a language model reads them.</sub>
 
-I'm a systems development student at ETEC, the public technical school network of São Paulo, Brazil, and a back-end engineer. I freelance, and I'm co-founder and co-CEO of [MOLS](https://www.instagram.com/mols.br/).
+I'm a systems developer and back-end engineer from Taquaritinga, Brazil. I freelance, and I'm co-founder and co-CEO of [MOLS](https://www.mols.com.br/), a studio that builds websites and web systems ([see our work](https://github.com/mols-solutions)).
+
+I finished my technical diploma in systems development at ETEC in 2026. In 2027 I start the college stage at Fatec, the last two years of AMS, a five-year program that joins technical high school and college.
 
 Outside class I teach myself front end, back end, AI engineering, and software engineering. I care about details, deliver on time, and learn fast.
 
@@ -23,14 +25,20 @@ If you have a role in mind, [message me on LinkedIn](https://www.linkedin.com/in
 
 | Area | What I focus on |
 | :-- | :-- |
-| **Front end** | Building interfaces with JavaScript and React, and connecting them to APIs |
-| **Back end** | APIs with Python and FastAPI, database design, and migrations with PostgreSQL and Supabase |
+| **Front end** | Building interfaces with JavaScript, TypeScript, React, and Next.js, and connecting them to APIs |
+| **Back end** | APIs with Python, FastAPI, and Django, database design, and migrations with PostgreSQL and Supabase |
 | **AI engineering** | How language models work, and how to build software on top of them |
 | **Software engineering and computer science** | Data structures, object-oriented programming, design patterns, and database systems |
 
 I'm also interested in cybersecurity and open source.
 
 ## What I'm building
+
+**MOLS Painel** is the internal dashboard my co-founder and I use to track leads, projects, and goals, synced with Notion. It runs on TypeScript, Next.js, Hono, and PostgreSQL.
+
+**MOLS Radar** is an internal prospecting tool and CRM, still an MVP. It uses AI models to research companies by niche, and a person reviews every result before it's saved. It runs on Python, Django, and PostgreSQL, and calls the OpenAI and OpenRouter APIs.
+
+Both repositories are private. I build with AI coding agents, and I'm happy to walk you through how each project works.
 
 **[prjBiblioteca](https://github.com/MKTTeus/prjBiblioteca)** is an online library for the 9 de Julho school in Taquaritinga, made by a team with React, FastAPI, and Supabase. I worked on the back end and made some of the database changes.
 
@@ -40,12 +48,14 @@ I'm also interested in cybersecurity and open source.
 
 <p><img src="./assets/languages.svg" height="44" alt="Python, Java, JavaScript, C#"></p>
 
+I also work with TypeScript, PHP, and SQL.
+
 ## Experience
 
-I've worked in software engineering for 6 months. Those projects are private and for internal use, so there's no public code or demo to show.
+I've worked as a systems development intern since May 2026. Those projects are private and for internal use, so there's no public code or demo to show.
 
 ## Languages I speak
 
 | Portuguese | English | Spanish |
 | :-- | :-- | :-- |
-| Fluent | Intermediate | Basic |
+| Native | Advanced | Basic |
